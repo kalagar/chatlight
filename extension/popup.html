@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<meta charset="utf-8">
+<style>
+  body { width: 260px; margin: 0; padding: 16px; font: 14px system-ui, sans-serif; color-scheme: light dark; }
+  label { display: block; margin-bottom: 12px; }
+  input { display: block; box-sizing: border-box; width: 100%; margin-top: 4px; padding: 8px; font: inherit; }
+  button { width: 100%; padding: 9px; font: inherit; font-weight: 600; cursor: pointer; }
+  #test { margin-top: 8px; }
+  p { margin: 12px 0 0; }
+</style>
+<form>
+  <label>OBS password <input id="password" type="password" autocomplete="off"></label>
+  <label>OBS port <input id="port" type="number" min="1" max="65535" value="4455" required></label>
+  <button>Save and connect</button>
+</form>
+<button id="test">Play test in OBS</button>
+<p role="status">Checking…</p>
+<script src="popup.js"></script>
+</html>
