@@ -73,3 +73,7 @@ After changing a file in `extension/`, reload the extension on `chrome://extensi
 ## Not supported yet
 
 New memberships, gifts and Super Stickers.
+
+## License
+
+[MIT](LICENSE)
