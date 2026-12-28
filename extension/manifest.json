@@ -1,6 +1,6 @@
 {
   "manifest_version": 3,
-  "name": "Live Chat to OBS",
+  "name": "Chatlight",
   "version": "1.0",
   "description": "Shows your YouTube live chat in OBS. Click a message to make it big on stream.",
   "minimum_chrome_version": "116",
